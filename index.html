@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <!-- Configurações básicas da página -->
+    <meta charset="UTF-8">
+
+    <!-- Responsividade para celulares e tablets -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Descrição da página -->
+    <meta name="description" 
+          content="Hora Certa - Organizador de consultas médicas, exames e medicamentos.">
+
+    <!-- Título da aba do navegador -->
+    <title>Hora Certa | Organizador Médico</title>
+
+
+    <!-- Arquivo de estilo futuro -->
+    <link rel="stylesheet" href="style.css">
+
+
+</head>
+
+
+<body>
+
+
+    <!-- =====================================================
+         CABEÇALHO DO SISTEMA
+    ====================================================== -->
+
+    <header class="topo">
+
+
+        <!-- Nome principal do sistema -->
+        <h1 class="logo">
+            💊 Hora Certa | Organizador Médico
+        </h1>
+
+
+        <!-- Menu de navegação -->
+        <nav aria-label="Menu principal">
+
+            <a href="#proximas">
+                Próximas Consultas
+            </a>
+
+            <a href="#historico">
+                Histórico
+            </a>
+
+            <a href="#medicamentos">
+                Medicamentos
+            </a>
+
+            <a href="#anexos">
+                Anexos
+            </a>
+
+        </nav>
+
+
+    </header>
+
+
+
+    <!-- =====================================================
+         CONTEÚDO PRINCIPAL
+    ====================================================== -->
+
+    <main>
+
+
+        <!-- Área de boas-vindas -->
+
+        <section class="saudacao">
+
+            <h2>
+                Olá, Dona Lúcia! ✨
+            </h2>
+
+
+            <p>
+                Bem-vinda ao 
+                <strong>
+                    Hora Certa | Organizador Médico
+                </strong>.
+            </p>
+
+
+            <p>
+                Você possui 
+                <strong>
+                    2 consultas agendadas
+                </strong>
+                para esta semana.
+            </p>
+
+
+        </section>
+
+
+
+
+
+        <!-- =====================================================
+             PRÓXIMAS CONSULTAS
+        ====================================================== -->
+
+
+        <section id="proximas">
+
+
+            <h2>
+                📅 Próximas Consultas
+            </h2>
+
+
+
+            <!-- Primeira consulta -->
+
+            <article class="consulta">
+
+
+                <h3>
+                    Dra. Mariana Couto — Cardiologista
+                </h3>
+
+
+                <time datetime="2026-07-08T07:30">
+
+                    Quarta-feira, 08 de julho de 2026 às 07h30
+
+                </time>
+
+
+
+                <ul>
+
+                    <li>
+                        <strong>Especialidade:</strong>
+                        Cardiologia
+                    </li>
+
+
+                    <li>
+                        <strong>Local:</strong>
+                        Hospital São Lucas - Sala 415
+                    </li>
+
+
+                    <li>
+                        <strong>Lembrete:</strong>
+                        Levar exame de sangue atualizado.
+                    </li>
+
+
+                </ul>
+
+
+            </article>
+
+
+
+
+
+            <!-- Segunda consulta -->
+
+
+            <article class="consulta">
+
+
+                <h3>
+                    Dr. Rodrigo Silva — Terapeuta
+                </h3>
+
+
+
+                <time datetime="2026-07-10T14:30">
+
+                    Sexta-feira, 10 de julho de 2026 às 14h30
+
+                </time>
+
+
+
+                <ul>
+
+
+                    <li>
+                        <strong>Especialidade:</strong>
+                        Terapia
+                    </li>
+
+
+                    <li>
+                        <strong>Local:</strong>
+                        Hospital São Lucas - Sala 430
+                    </li>
+
+
+                    <li>
+                        <strong>Lembrete:</strong>
+                        Levar documentos e exames anteriores.
+                    </li>
+
+
+                </ul>
+
+
+            </article>
+
+
+        </section>
+
+
+
+
+
+        <!-- =====================================================
+             HISTÓRICO MÉDICO
+        ====================================================== -->
+
+
+        <section id="historico">
+
+
+            <h2>
+                📖 Histórico Médico
+            </h2>
+
+
+
+            <table border="1">
+
+
+                <caption>
+                    Últimas consultas realizadas
+                </caption>
+
+
+
+                <thead>
+
+                    <tr>
+
+                        <th>
+                            Data
+                        </th>
+
+                        <th>
+                            Profissional
+                        </th>
+
+                        <th>
+                            Observações
+                        </th>
+
+                    </tr>
+
+                </thead>
+
+
+
+                <tbody>
+
+
+                    <tr>
+
+                        <td>
+                            10/06/2026
+                        </td>
+
+
+                        <td>
+                            Dra. Mariana Couto
+                        </td>
+
+
+                        <td>
+                            Consulta de rotina.
+                        </td>
+
+
+                    </tr>
+
+
+
+                    <tr>
+
+                        <td>
+                            15/06/2026
+                        </td>
+
+
+                        <td>
+                            Dr. Marcos Silas
+                        </td>
+
+
+                        <td>
+                            Retorno de exames.
+                        </td>
+
+
+                    </tr>
+
+
+                </tbody>
+
+
+            </table>
+
+
+
+        </section>
+
+
+
+
+
+        <!-- =====================================================
+             MEDICAMENTOS
+        ====================================================== -->
+
+
+        <section id="medicamentos">
+
+
+            <h2>
+                💊 Medicamentos
+            </h2>
+
+
+
+            <ul>
+
+
+                <li>
+                    Losartana - 1 comprimido às 08h.
+                </li>
+
+
+                <li>
+                    Vitamina D - Após o almoço.
+                </li>
+
+
+                <li>
+                    Ômega 3 - Antes de dormir.
+                </li>
+
+
+            </ul>
+
+
+        </section>
+
+
+
+
+
+        <!-- =====================================================
+             ANEXOS E DOCUMENTOS
+        ====================================================== -->
+
+
+        <section id="anexos">
+
+
+            <h2>
+                📎 Documentos e Exames
+            </h2>
+
+
+
+            <ul>
+
+
+                <li>
+                    📄 Exame de Sangue.pdf
+                </li>
+
+
+                <li>
+                    📄 Raio-X do Tórax.pdf
+                </li>
+
+
+                <li>
+                    📄 Receita Médica.pdf
+                </li>
+
+
+            </ul>
+
+
+        </section>
+
+
+
+    </main>
+
+
+
+
+
+    <!-- =====================================================
+         RODAPÉ
+    ====================================================== -->
+
+
+    <footer>
+
+
+        <p>
+            &copy; 2026 - Hora Certa | Organizador Médico
+        </p>
+
+
+        <p>
+            Desenvolvido para auxiliar no controle
+            de consultas, exames e medicamentos.
+        </p>
+
+
+    </footer>
+
+
+
+</body>
+
+</html>
